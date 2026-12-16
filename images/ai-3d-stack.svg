@@ -69,10 +69,10 @@
     <!-- =========================================================== -->
     <!-- LEFT PANEL: 3D GRADIENT DESCENT LOSS LANDSCAPE              -->
     <!-- =========================================================== -->
-    <text x="34" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6" fill="#00ffe7">
+    <text x="34" y="38" font-family="'Cascadia Code', 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6" fill="#00ffe7">
       3D LOSS LANDSCAPE // GRADIENT DESCENT
     </text>
-    <text x="502" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#94a3b8">
+    <text x="502" y="38" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="10" fill="#94a3b8">
       ADAMW · CONVERGED
     </text>
 
@@ -96,17 +96,17 @@
     </circle>
 
     <!-- Bottom Math Telemetry Caption -->
-    <text x="268" y="352" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748b" letter-spacing="0.8">
+    <text x="268" y="352" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="10.5" fill="#64748b" letter-spacing="0.8">
       θₜ₊₁ = θₜ − η ∇L(θₜ)   ·   20×20 ISOMETRIC PROJECTION
     </text>
 
     <!-- =========================================================== -->
     <!-- RIGHT PANEL: 3D ISOMETRIC STACKED GLASS AI ARCHITECTURE     -->
     <!-- =========================================================== -->
-    <text x="562" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6" fill="#c4b5fd">
+    <text x="562" y="38" font-family="'Cascadia Code', 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6" fill="#c4b5fd">
       3D ISOMETRIC STACK // PRODUCTION AI
     </text>
-    <text x="1068" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ff6e00">
+    <text x="1068" y="38" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="10" fill="#ff6e00">
       4-LAYER ARCHITECTURE
     </text>
 
@@ -129,8 +129,8 @@
       <!-- Leader callout line & crisp label -->
       <line x1="784.2" y1="293.5" x2="816.0" y2="293.5" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="3 3" />
       <circle cx="784.2" cy="293.5" r="2.6" fill="#38bdf8" filter="url(#glow-pt)" />
-      <text x="826.0" y="290.5" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">01 · INGESTION PLANE</text>
-      <text x="826.0" y="306.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#94a3b8">Papers · CCTV · Whisper · Vectors</text>
+      <text x="826.0" y="290.5" font-family="'Bahnschrift', 'DIN Alternate', 'SF Pro Display', 'Segoe UI Variable Display', 'Avenir Next', system-ui, sans-serif" letter-spacing="0.5" font-size="12.5" font-weight="700" fill="#f8fafc">01 · INGESTION PLANE</text>
+      <text x="826.0" y="306.5" font-family="'Cascadia Code', 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="10.2" fill="#94a3b8">Papers · CCTV · Whisper · Vectors</text>
     </g>
 
     <g class="iso-layer l2">
@@ -145,8 +145,8 @@
       <!-- Leader callout line & crisp label -->
       <line x1="784.2" y1="233.5" x2="816.0" y2="233.5" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="3 3" />
       <circle cx="784.2" cy="233.5" r="2.6" fill="#a78bfa" filter="url(#glow-pt)" />
-      <text x="826.0" y="230.5" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">02 · MODELING PLANE</text>
-      <text x="826.0" y="246.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#94a3b8">Llama 3.2 · BERT · TFT · GAT · YOLO</text>
+      <text x="826.0" y="230.5" font-family="'Bahnschrift', 'DIN Alternate', 'SF Pro Display', 'Segoe UI Variable Display', 'Avenir Next', system-ui, sans-serif" letter-spacing="0.5" font-size="12.5" font-weight="700" fill="#f8fafc">02 · MODELING PLANE</text>
+      <text x="826.0" y="246.5" font-family="'Cascadia Code', 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="10.2" fill="#94a3b8">Llama 3.2 · BERT · TFT · GAT · YOLO</text>
     </g>
 
     <g class="iso-layer l3">
@@ -161,8 +161,8 @@
       <!-- Leader callout line & crisp label -->
       <line x1="784.2" y1="173.5" x2="816.0" y2="173.5" stroke="#ff6e00" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="3 3" />
       <circle cx="784.2" cy="173.5" r="2.6" fill="#ff6e00" filter="url(#glow-pt)" />
-      <text x="826.0" y="170.5" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">03 · AGENTIC PLANE</text>
-      <text x="826.0" y="186.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#94a3b8">LangGraph · Vellum-AI · Citations</text>
+      <text x="826.0" y="170.5" font-family="'Bahnschrift', 'DIN Alternate', 'SF Pro Display', 'Segoe UI Variable Display', 'Avenir Next', system-ui, sans-serif" letter-spacing="0.5" font-size="12.5" font-weight="700" fill="#f8fafc">03 · AGENTIC PLANE</text>
+      <text x="826.0" y="186.5" font-family="'Cascadia Code', 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="10.2" fill="#94a3b8">LangGraph · Vellum-AI · Citations</text>
     </g>
 
     <g class="iso-layer l4">
@@ -177,8 +177,8 @@
       <!-- Leader callout line & crisp label -->
       <line x1="784.2" y1="113.5" x2="816.0" y2="113.5" stroke="#00ffe7" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="3 3" />
       <circle cx="784.2" cy="113.5" r="2.6" fill="#00ffe7" filter="url(#glow-pt)" />
-      <text x="826.0" y="110.5" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">04 · SERVING PLANE</text>
-      <text x="826.0" y="126.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#94a3b8">FastAPI · Next.js 14 · ONNX · Docker</text>
+      <text x="826.0" y="110.5" font-family="'Bahnschrift', 'DIN Alternate', 'SF Pro Display', 'Segoe UI Variable Display', 'Avenir Next', system-ui, sans-serif" letter-spacing="0.5" font-size="12.5" font-weight="700" fill="#f8fafc">04 · SERVING PLANE</text>
+      <text x="826.0" y="126.5" font-family="'Cascadia Code', 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="10.2" fill="#94a3b8">FastAPI · Next.js 14 · ONNX · Docker</text>
     </g>
 
     <!-- Live Data Photons Ascending Through All 4 3D Layers -->
