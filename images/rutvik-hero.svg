@@ -1,0 +1,298 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 300" width="100%" height="300" role="img" aria-label="Rutvik Prajapati — AI / ML Engineer">
+  <defs>
+    <!-- Card clip -->
+    <clipPath id="shell-clip">
+      <rect x="1" y="1" width="1098" height="298" rx="16" />
+    </clipPath>
+
+    <!-- Subtle carbon-obsidian canvas -->
+    <linearGradient id="canvas-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="55%" stop-color="#0b0d14" />
+      <stop offset="100%" stop-color="#090a10" />
+    </linearGradient>
+
+    <!-- Ultra-subtle dot matrix pattern -->
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.85" fill="#ffffff" fill-opacity="0.075" />
+    </pattern>
+
+    <!-- Refined ambient atmospheric glow (soft, low-saturation luxury depth) -->
+    <radialGradient id="ambient-indigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.26">
+        <animate attributeName="stop-color" values="#4f46e5;#0ea5e9;#7c3aed;#4f46e5" dur="14s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="ambient-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.18">
+        <animate attributeName="stop-color" values="#06b6d4;#6366f1;#38bdf8;#06b6d4" dur="16s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Crisp metallic-white sheen sweep for the Hero Name (zero muddy blur!) -->
+    <linearGradient id="name-sheen" x1="0%" y1="0%" x2="100%" y2="0%" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e2e8f0" />
+      <stop offset="38%" stop-color="#ffffff" />
+      <stop offset="50%" stop-color="#7dd3fc" />
+      <stop offset="62%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#cbd5e1" />
+      <animateTransform attributeName="gradientTransform" type="translate" from="-480 0" to="680 0" dur="6.5s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <!-- Moving top-edge specular hairline glint (Linear / Vercel glass effect) -->
+    <linearGradient id="top-glint" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="45%" stop-color="#818cf8" stop-opacity="0.75" />
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Hairline wave gradients (Stripe / OpenAI aesthetic) -->
+    <linearGradient id="wave-g1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.05" />
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.85" />
+      <stop offset="75%" stop-color="#818cf8" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.05" />
+    </linearGradient>
+    <linearGradient id="wave-g2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.05" />
+      <stop offset="35%" stop-color="#a78bfa" stop-opacity="0.70" />
+      <stop offset="70%" stop-color="#38bdf8" stop-opacity="0.60" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.05" />
+    </linearGradient>
+
+    <!-- Subtle ambient blur only for background atmosphere -->
+    <filter id="soft-blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="48" />
+    </filter>
+
+    <!-- Crisp left-to-right SMIL typing paths for the terminal bar -->
+    <path id="cmd-1" d="m74,213 h540">
+      <animate attributeName="d" dur="15s" repeatCount="indefinite"
+        values="m74,213 h0; m74,213 h540; m74,213 h540; m74,213 h0; m74,213 h0"
+        keyTimes="0; 0.14; 0.29; 0.33; 1" />
+    </path>
+    <path id="cmd-2" d="m74,213 h0">
+      <animate attributeName="d" dur="15s" repeatCount="indefinite"
+        values="m74,213 h0; m74,213 h0; m74,213 h540; m74,213 h540; m74,213 h0; m74,213 h0"
+        keyTimes="0; 0.34; 0.48; 0.62; 0.66; 1" />
+    </path>
+    <path id="cmd-3" d="m74,213 h0">
+      <animate attributeName="d" dur="15s" repeatCount="indefinite"
+        values="m74,213 h0; m74,213 h0; m74,213 h540; m74,213 h540; m74,213 h0"
+        keyTimes="0; 0.67; 0.81; 0.95; 1" />
+    </path>
+  </defs>
+
+  <style>
+    /* Smooth executive character-by-character entrance reveal on Rutvik Prajapati */
+    .l { opacity: 1; animation: reveal 10s ease-in-out infinite; }
+    @keyframes reveal {
+      0%   { opacity: 0.15; }
+      5%   { opacity: 1; }
+      90%  { opacity: 1; }
+      96%  { opacity: 0.40; }
+      100% { opacity: 0.15; }
+    }
+    .d01 { animation-delay: 0.00s; } .d02 { animation-delay: 0.04s; }
+    .d03 { animation-delay: 0.08s; } .d04 { animation-delay: 0.12s; }
+    .d05 { animation-delay: 0.16s; } .d06 { animation-delay: 0.20s; }
+    .d07 { animation-delay: 0.28s; } .d08 { animation-delay: 0.32s; }
+    .d09 { animation-delay: 0.36s; } .d10 { animation-delay: 0.40s; }
+    .d11 { animation-delay: 0.44s; } .d12 { animation-delay: 0.48s; }
+    .d13 { animation-delay: 0.52s; } .d14 { animation-delay: 0.56s; }
+    .d15 { animation-delay: 0.60s; }
+
+    .dot-live { animation: live-pulse 2.2s ease-in-out infinite; }
+    @keyframes live-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+
+    .attn { animation: cell-breathe 3.6s ease-in-out infinite; }
+    @keyframes cell-breathe { 0%, 100% { opacity: 0.20; } 50% { opacity: 0.92; } }
+
+    .glint-bar { animation: glide 7s ease-in-out infinite; }
+    @keyframes glide { 0% { transform: translateX(-380px); } 100% { transform: translateX(1180px); } }
+  </style>
+
+  <!-- Clipped Canvas -->
+  <g clip-path="url(#shell-clip)">
+    <rect width="1100" height="300" fill="url(#canvas-bg)" />
+    <rect width="1100" height="300" fill="url(#dot-grid)" />
+
+    <!-- Subtle Ambient Mesh Atmosphere -->
+    <g filter="url(#soft-blur)">
+      <ellipse cx="860" cy="110" rx="280" ry="150" fill="url(#ambient-indigo)">
+        <animate attributeName="cx" values="860;740;860" dur="14s" repeatCount="indefinite" />
+      </ellipse>
+      <ellipse cx="220" cy="250" rx="240" ry="120" fill="url(#ambient-cyan)">
+        <animate attributeName="cx" values="220;340;220" dur="16s" repeatCount="indefinite" />
+      </ellipse>
+    </g>
+
+    <!-- Moving Top Specular Hairline Glint -->
+    <rect x="0" y="0.5" width="320" height="1.5" fill="url(#top-glint)" class="glint-bar" />
+
+    <!-- =========================================================== -->
+    <!-- LEFT COLUMN: EXECUTIVE EDITORIAL TYPOGRAPHY                 -->
+    <!-- =========================================================== -->
+
+    <!-- Eyebrow Status Pill -->
+    <g transform="translate(52, 40)">
+      <rect x="0" y="0" width="276" height="24" rx="12" fill="#11131c" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1" />
+      <circle cx="15" cy="12" r="3.5" fill="#10b981" class="dot-live" />
+      <text x="27" y="15.8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#94a3b8">
+        ONLINE · AI / ML SYSTEMS · IN
+      </text>
+    </g>
+
+    <!-- Crisp Hero Name (Title Case, Editorial Weight, Metallic Sheen, Zero Muddy Blur) -->
+    <text x="52" y="128"
+      font-family="system-ui, -apple-system, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif"
+      font-size="54" font-weight="800" letter-spacing="-1.2" fill="url(#name-sheen)">
+      <tspan class="l d01">R</tspan><tspan class="l d02">u</tspan><tspan class="l d03">t</tspan><tspan class="l d04">v</tspan><tspan class="l d05">i</tspan><tspan class="l d06">k</tspan><tspan> </tspan><tspan class="l d07">P</tspan><tspan class="l d08">r</tspan><tspan class="l d09">a</tspan><tspan class="l d10">j</tspan><tspan class="l d11">a</tspan><tspan class="l d12">p</tspan><tspan class="l d13">a</tspan><tspan class="l d14">t</tspan><tspan class="l d15">i</tspan>
+    </text>
+
+    <!-- Crisp Positioning Subtitle (measured width ~429px, 185px clean margin before right panel) -->
+    <text x="54" y="162"
+      font-family="system-ui, -apple-system, 'Segoe UI', Inter, Roboto, sans-serif"
+      font-size="15.5" font-weight="500" fill="#94a3b8">
+      AI / ML Engineer  ·  <tspan fill="#e2e8f0">LLMs, Hybrid RAG &amp; Agentic Systems</tspan>
+    </text>
+
+    <!-- Live Interactive Glass Terminal Prompt Bar -->
+    <g>
+      <rect x="52" y="188" width="576" height="38" rx="10" fill="#0d1018" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1" />
+      <!-- Subtle subtle accent left edge -->
+      <rect x="52" y="196" width="2.5" height="22" rx="1.25" fill="#38bdf8" />
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="500">
+        <text fill="#38bdf8">
+          <textPath href="#cmd-1">$ train --model llama-3.1-8b --peft qlora --eval deepeval</textPath>
+        </text>
+        <text fill="#a5b4fc">
+          <textPath href="#cmd-2">$ serve --rag hybrid-bm25-dense --rerank cross-encoder</textPath>
+        </text>
+        <text fill="#34d399">
+          <textPath href="#cmd-3">$ deploy --agents langgraph-mcp --infra fastapi-docker-k8s</textPath>
+        </text>
+      </g>
+    </g>
+
+    <!-- Minimal Footer Metadata Strip -->
+    <text x="54" y="258"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+      font-size="11.5" fill="#64748b" letter-spacing="0.4">
+      AIDTM, Ahmedabad  ·  github.com/Rutvik5o  ·  50+ Repositories
+    </text>
+
+    <!-- =========================================================== -->
+    <!-- RIGHT COLUMN: PRECISION NEURAL WAVE + ATTENTION HUD PANEL   -->
+    <!-- =========================================================== -->
+    <g transform="translate(668, 32)">
+      <!-- Frosted glass sub-panel -->
+      <rect x="0" y="0" width="386" height="236" rx="14" fill="#0c0f18" fill-opacity="0.92" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1" />
+
+      <!-- Panel top bar -->
+      <circle cx="18" cy="18" r="3" fill="#334155" />
+      <circle cx="30" cy="18" r="3" fill="#334155" />
+      <circle cx="42" cy="18" r="3" fill="#334155" />
+      <text x="370" y="21.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#64748b" letter-spacing="1">
+        INFERENCE · LOSS SURFACE
+      </text>
+      <line x1="1" y1="34" x2="385" y2="34" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1" />
+
+      <!-- Animated Hairline 3D Perspective Loss/Attention Wave Mesh -->
+      <g fill="none" stroke-width="1.25">
+        <path stroke="url(#wave-g1)">
+          <animate attributeName="d" dur="7s" repeatCount="indefinite"
+            values="M 18,96 C 90,52 155,134 228,84 C 285,46 325,112 368,86;
+                    M 18,86 C 95,126 155,54 228,104 C 285,132 325,60 368,94;
+                    M 18,96 C 90,52 155,134 228,84 C 285,46 325,112 368,86" />
+        </path>
+        <path stroke="url(#wave-g2)" opacity="0.82">
+          <animate attributeName="d" dur="8.5s" repeatCount="indefinite"
+            values="M 18,104 C 95,66 150,140 226,94 C 288,58 326,122 368,96;
+                    M 18,94 C 90,132 160,64 226,112 C 286,138 328,70 368,104;
+                    M 18,104 C 95,66 150,140 226,94 C 288,58 326,122 368,96" />
+        </path>
+        <path stroke="url(#wave-g1)" opacity="0.55">
+          <animate attributeName="d" dur="10s" repeatCount="indefinite"
+            values="M 18,112 C 100,78 158,144 232,102 C 292,70 330,128 368,106;
+                    M 18,102 C 95,138 164,74 232,118 C 290,142 330,82 368,112;
+                    M 18,112 C 100,78 158,144 232,102 C 292,70 330,128 368,106" />
+        </path>
+        <path stroke="url(#wave-g2)" opacity="0.32">
+          <animate attributeName="d" dur="11.5s" repeatCount="indefinite"
+            values="M 18,120 C 105,90 162,148 236,112 C 296,82 332,134 368,116;
+                    M 18,110 C 100,144 168,86 236,126 C 296,148 332,92 368,120;
+                    M 18,120 C 105,90 162,148 236,112 C 296,82 332,134 368,116" />
+        </path>
+      </g>
+
+      <!-- Clean luminous sample point riding primary curve -->
+      <circle r="3" fill="#38bdf8">
+        <animateMotion dur="5.5s" repeatCount="indefinite"
+          path="M 18,96 C 90,52 155,134 228,84 C 285,46 325,112 368,86" />
+      </circle>
+
+      <!-- Divider inside panel -->
+      <line x1="18" y1="146" x2="368" y2="146" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1" />
+
+      <!-- Live Micro Attention-Head Weight Matrix (3 x 12 calibrated squares) -->
+      <text x="18" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748b" letter-spacing="1">
+        ATTENTION HEADS · SOFTMAX(QKᵀ/√d)
+      </text>
+      <text x="368" y="164" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#38bdf8">
+        bf16 · 0.992
+      </text>
+
+      <g transform="translate(18, 174)">
+        <!-- Row 1 (12 uniform 24px cells, 5.6px gap = 350px exact symmetric span) -->
+        <rect x="0"     y="0" width="24" height="10" rx="2.5" fill="#38bdf8" class="attn" style="animation-delay:0.0s" />
+        <rect x="29.6"  y="0" width="24" height="10" rx="2.5" fill="#6366f1" class="attn" style="animation-delay:0.5s" />
+        <rect x="59.2"  y="0" width="24" height="10" rx="2.5" fill="#38bdf8" class="attn" style="animation-delay:1.1s" />
+        <rect x="88.8"  y="0" width="24" height="10" rx="2.5" fill="#818cf8" class="attn" style="animation-delay:1.8s" />
+        <rect x="118.4" y="0" width="24" height="10" rx="2.5" fill="#0ea5e9" class="attn" style="animation-delay:0.3s" />
+        <rect x="148.0" y="0" width="24" height="10" rx="2.5" fill="#6366f1" class="attn" style="animation-delay:2.2s" />
+        <rect x="177.6" y="0" width="24" height="10" rx="2.5" fill="#38bdf8" class="attn" style="animation-delay:0.9s" />
+        <rect x="207.2" y="0" width="24" height="10" rx="2.5" fill="#a78bfa" class="attn" style="animation-delay:1.5s" />
+        <rect x="236.8" y="0" width="24" height="10" rx="2.5" fill="#38bdf8" class="attn" style="animation-delay:2.6s" />
+        <rect x="266.4" y="0" width="24" height="10" rx="2.5" fill="#6366f1" class="attn" style="animation-delay:0.7s" />
+        <rect x="296.0" y="0" width="24" height="10" rx="2.5" fill="#0ea5e9" class="attn" style="animation-delay:1.9s" />
+        <rect x="325.6" y="0" width="24" height="10" rx="2.5" fill="#38bdf8" class="attn" style="animation-delay:0.2s" />
+
+        <!-- Row 2 -->
+        <rect x="0"     y="16" width="24" height="10" rx="2.5" fill="#6366f1" class="attn" style="animation-delay:1.3s" />
+        <rect x="29.6"  y="16" width="24" height="10" rx="2.5" fill="#38bdf8" class="attn" style="animation-delay:0.2s" />
+        <rect x="59.2"  y="16" width="24" height="10" rx="2.5" fill="#a78bfa" class="attn" style="animation-delay:2.4s" />
+        <rect x="88.8"  y="16" width="24" height="10" rx="2.5" fill="#38bdf8" class="attn" style="animation-delay:0.8s" />
+        <rect x="118.4" y="16" width="24" height="10" rx="2.5" fill="#6366f1" class="attn" style="animation-delay:1.6s" />
+        <rect x="148.0" y="16" width="24" height="10" rx="2.5" fill="#38bdf8" class="attn" style="animation-delay:0.4s" />
+        <rect x="177.6" y="16" width="24" height="10" rx="2.5" fill="#818cf8" class="attn" style="animation-delay:2.1s" />
+        <rect x="207.2" y="16" width="24" height="10" rx="2.5" fill="#0ea5e9" class="attn" style="animation-delay:1.0s" />
+        <rect x="236.8" y="16" width="24" height="10" rx="2.5" fill="#6366f1" class="attn" style="animation-delay:0.6s" />
+        <rect x="266.4" y="16" width="24" height="10" rx="2.5" fill="#38bdf8" class="attn" style="animation-delay:2.8s" />
+        <rect x="296.0" y="16" width="24" height="10" rx="2.5" fill="#a78bfa" class="attn" style="animation-delay:1.4s" />
+        <rect x="325.6" y="16" width="24" height="10" rx="2.5" fill="#6366f1" class="attn" style="animation-delay:2.0s" />
+
+        <!-- Row 3 -->
+        <rect x="0"     y="32" width="24" height="10" rx="2.5" fill="#a78bfa" class="attn" style="animation-delay:2.5s" />
+        <rect x="29.6"  y="32" width="24" height="10" rx="2.5" fill="#6366f1" class="attn" style="animation-delay:1.7s" />
+        <rect x="59.2"  y="32" width="24" height="10" rx="2.5" fill="#0ea5e9" class="attn" style="animation-delay:0.6s" />
+        <rect x="88.8"  y="32" width="24" height="10" rx="2.5" fill="#6366f1" class="attn" style="animation-delay:2.9s" />
+        <rect x="118.4" y="32" width="24" height="10" rx="2.5" fill="#38bdf8" class="attn" style="animation-delay:1.2s" />
+        <rect x="148.0" y="32" width="24" height="10" rx="2.5" fill="#a78bfa" class="attn" style="animation-delay:0.1s" />
+        <rect x="177.6" y="32" width="24" height="10" rx="2.5" fill="#38bdf8" class="attn" style="animation-delay:1.9s" />
+        <rect x="207.2" y="32" width="24" height="10" rx="2.5" fill="#6366f1" class="attn" style="animation-delay:0.4s" />
+        <rect x="236.8" y="32" width="24" height="10" rx="2.5" fill="#0ea5e9" class="attn" style="animation-delay:2.3s" />
+        <rect x="266.4" y="32" width="24" height="10" rx="2.5" fill="#a78bfa" class="attn" style="animation-delay:1.1s" />
+        <rect x="296.0" y="32" width="24" height="10" rx="2.5" fill="#38bdf8" class="attn" style="animation-delay:0.5s" />
+        <rect x="325.6" y="32" width="24" height="10" rx="2.5" fill="#10b981" class="attn" style="animation-delay:1.6s" />
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp 1px Architectural Glass Outer Border -->
+  <rect x="1" y="1" width="1098" height="298" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1" />
+</svg>

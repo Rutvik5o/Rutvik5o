@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 320" width="100%" height="320" role="img" aria-label="AI Engineering Capability Radar and Production Pipeline">
+  <defs>
+    <clipPath id="panel-clip">
+      <rect x="1" y="1" width="1098" height="318" rx="16" />
+    </clipPath>
+
+    <linearGradient id="panel-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="100%" stop-color="#0c0f18" />
+    </linearGradient>
+
+    <pattern id="micro-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.8" fill="#ffffff" fill-opacity="0.06" />
+    </pattern>
+
+    <linearGradient id="poly-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.22" />
+    </linearGradient>
+
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .pulse-v {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pv 3s ease-in-out infinite;
+    }
+    @keyframes pv {
+      0%, 100% { transform: scale(1); opacity: 0.85; }
+      50%      { transform: scale(1.35); opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#panel-clip)">
+    <rect width="1100" height="320" fill="url(#panel-bg)" />
+    <rect width="1100" height="320" fill="url(#micro-dots)" />
+
+    <!-- Subtle Vertical Divider -->
+    <line x1="510" y1="24" x2="510" y2="296" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1" />
+
+    <!-- =========================================================== -->
+    <!-- LEFT PANEL: MINIMALIST 6-AXIS CAPABILITY RADAR              -->
+    <!-- =========================================================== -->
+    <text x="36" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.6" fill="#94a3b8">
+      01 / CAPABILITY MATRIX
+    </text>
+    <text x="476" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#38bdf8">
+      6-AXIS · PROD
+    </text>
+
+    <!-- Crisp Concentric Hexagons centered at (255, 178) -->
+    <g fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1">
+      <polygon points="255,146 283,162 283,194 255,210 227,194 227,162" />
+      <polygon points="255,114 310,146 310,210 255,242 200,210 200,146" />
+      <polygon points="255,82 338,130 338,226 255,274 172,226 172,130" stroke-opacity="0.18" />
+      <line x1="255" y1="82"  x2="255" y2="274" />
+      <line x1="172" y1="130" x2="338" y2="226" />
+      <line x1="338" y1="130" x2="172" y2="226" />
+    </g>
+
+    <!-- Subtle Precision Radar Sweep -->
+    <g transform="translate(255, 178)">
+      <path d="M 0,0 L 0,-96 A 96,96 0 0,1 68,-68 Z" fill="url(#sweep)">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="7s" repeatCount="indefinite" />
+      </path>
+    </g>
+
+    <!-- Data Polygon -->
+    <polygon
+      points="255,88 332,134 324,218 255,256 188,216 178,134"
+      fill="url(#poly-fill)" stroke="#38bdf8" stroke-width="1.6" />
+
+    <!-- Crisp Data Vertices -->
+    <circle cx="255" cy="88"  r="3.2" fill="#e0f2fe" stroke="#38bdf8" stroke-width="1.5" class="pulse-v" />
+    <circle cx="332" cy="134" r="3.2" fill="#e0f2fe" stroke="#38bdf8" stroke-width="1.5" class="pulse-v" style="animation-delay:0.5s" />
+    <circle cx="324" cy="218" r="3.2" fill="#e0f2fe" stroke="#818cf8" stroke-width="1.5" class="pulse-v" style="animation-delay:1.0s" />
+    <circle cx="255" cy="256" r="3.2" fill="#e0f2fe" stroke="#818cf8" stroke-width="1.5" class="pulse-v" style="animation-delay:1.5s" />
+    <circle cx="188" cy="216" r="3.2" fill="#e0f2fe" stroke="#a78bfa" stroke-width="1.5" class="pulse-v" style="animation-delay:2.0s" />
+    <circle cx="178" cy="134" r="3.2" fill="#e0f2fe" stroke="#38bdf8" stroke-width="1.5" class="pulse-v" style="animation-delay:2.5s" />
+
+    <!-- Crisp Minimalist Labels -->
+    <g font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="600" fill="#cbd5e1">
+      <text x="255" y="68"  text-anchor="middle">LLMs &amp; Post-Training</text>
+      <text x="350" y="132" text-anchor="start">Hybrid RAG</text>
+      <text x="348" y="232" text-anchor="start">Agentic AI</text>
+      <text x="255" y="294" text-anchor="middle">MLOps &amp; Serving</text>
+      <text x="160" y="232" text-anchor="end">Vision &amp; VLMs</text>
+      <text x="160" y="132" text-anchor="end">Deep Learning</text>
+    </g>
+
+    <!-- =========================================================== -->
+    <!-- RIGHT PANEL: PRODUCTION AI ARCHITECTURE TELEMETRY           -->
+    <!-- =========================================================== -->
+    <text x="546" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.6" fill="#94a3b8">
+      02 / PRODUCTION LIFECYCLE
+    </text>
+    <text x="1064" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#10b981">
+      ● PIPELINE ACTIVE
+    </text>
+
+    <!-- Vertical Backbone Track + Live Traveling Pulse -->
+    <line x1="566" y1="84" x2="566" y2="262" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.2" />
+    <circle cx="566" r="3.2" fill="#38bdf8">
+      <animate attributeName="cy" values="84;262;84" dur="5.2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.3;1;1;0.3" dur="5.2s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Stage 01 -->
+    <g transform="translate(546, 62)">
+      <circle cx="20" cy="22" r="5" fill="#09090b" stroke="#38bdf8" stroke-width="1.8" />
+      <rect x="40" y="0" width="478" height="44" rx="10" fill="#11131c" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1" />
+      <text x="56" y="18" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">01 · Ingestion &amp; Hybrid Indexing</text>
+      <text x="56" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">Docs · Video · Streams  →  BM25 + Dense Vectors (Pinecone / Qdrant)</text>
+    </g>
+
+    <!-- Stage 02 -->
+    <g transform="translate(546, 120)">
+      <circle cx="20" cy="22" r="5" fill="#09090b" stroke="#818cf8" stroke-width="1.8" />
+      <rect x="40" y="0" width="478" height="44" rx="10" fill="#11131c" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1" />
+      <text x="56" y="18" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">02 · Fine-Tuning &amp; Retrieval Precision</text>
+      <text x="56" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">LLaMA-3.1 QLoRA · PEFT · Cross-Encoder Reranking · vLLM</text>
+    </g>
+
+    <!-- Stage 03 -->
+    <g transform="translate(546, 178)">
+      <circle cx="20" cy="22" r="5" fill="#09090b" stroke="#a78bfa" stroke-width="1.8" />
+      <rect x="40" y="0" width="478" height="44" rx="10" fill="#11131c" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1" />
+      <text x="56" y="18" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">03 · Stateful Agent Orchestration</text>
+      <text x="56" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">LangGraph · MCP Tool Execution · Episodic Memory · Reflection</text>
+    </g>
+
+    <!-- Stage 04 -->
+    <g transform="translate(546, 236)">
+      <circle cx="20" cy="22" r="5" fill="#09090b" stroke="#10b981" stroke-width="1.8" />
+      <rect x="40" y="0" width="478" height="44" rx="10" fill="#11131c" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1" />
+      <text x="56" y="18" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">04 · Low-Latency Serving &amp; Evals</text>
+      <text x="56" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">FastAPI · Docker · Kubernetes · MLflow · DeepEval / RAGAS</text>
+    </g>
+  </g>
+
+  <!-- Crisp 1px Outer Border -->
+  <rect x="1" y="1" width="1098" height="318" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1" />
+</svg>
