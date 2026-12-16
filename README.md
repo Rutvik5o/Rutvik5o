@@ -196,17 +196,17 @@ flowchart LR
   }
 }}%%
 quadrantChart
-    title AI System Latency vs. Reasoning Trade-Offs
+    title AI System Latency vs Reasoning Trade-Offs
     x-axis High Latency --> Low Latency
     y-axis Fast Perception --> Deep Reasoning
-    quadrant-1 Production Agents (Sweet Spot)
-    quadrant-2 Deep Research & Forecasting
+    quadrant-1 Production Agents
+    quadrant-2 Deep Research and Forecasting
     quadrant-3 Offline Batch Training
     quadrant-4 Real-Time Edge Vision
     Vellum-AI Research RAG: [0.68, 0.90] radius: 10, color: #00ffe7, stroke-color: #ffffff, stroke-width: 1.5px
-    ChainGuard TFT + GAT: [0.42, 0.88] radius: 10, color: #a78bfa, stroke-color: #ffffff, stroke-width: 1.5px
+    ChainGuard TFT GAT: [0.42, 0.88] radius: 10, color: #a78bfa, stroke-color: #ffffff, stroke-width: 1.5px
     CrowdVision YOLOv8n ONNX: [0.94, 0.34] radius: 9, color: #ff6e00, stroke-color: #ffffff, stroke-width: 1.5px
-    EduRAG Local Llama 3.2: [0.82, 0.72] radius: 9, color: #38bdf8, stroke-color: #ffffff, stroke-width: 1.5px
+    EduRAG Local Llama: [0.82, 0.72] radius: 9, color: #38bdf8, stroke-color: #ffffff, stroke-width: 1.5px
 ```
 
 </details>
