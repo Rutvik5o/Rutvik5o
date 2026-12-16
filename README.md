@@ -203,10 +203,10 @@ quadrantChart
     quadrant-2 Deep Research and Forecasting
     quadrant-3 Offline Batch Training
     quadrant-4 Real-Time Edge Vision
-    Vellum-AI Research RAG: [0.68, 0.90] radius: 10, color: #00ffe7, stroke-color: #ffffff, stroke-width: 1.5px
-    ChainGuard TFT GAT: [0.42, 0.88] radius: 10, color: #a78bfa, stroke-color: #ffffff, stroke-width: 1.5px
-    CrowdVision YOLOv8n ONNX: [0.94, 0.34] radius: 9, color: #ff6e00, stroke-color: #ffffff, stroke-width: 1.5px
-    EduRAG Local Llama: [0.82, 0.72] radius: 9, color: #38bdf8, stroke-color: #ffffff, stroke-width: 1.5px
+    Vellum-AI Research RAG: [0.68, 0.90] radius: 10, color: #00ffe7, stroke-color: #ffffff, stroke-width: 2px
+    ChainGuard TFT GAT: [0.42, 0.88] radius: 10, color: #a78bfa, stroke-color: #ffffff, stroke-width: 2px
+    CrowdVision YOLOv8n ONNX: [0.94, 0.34] radius: 9, color: #ff6e00, stroke-color: #ffffff, stroke-width: 2px
+    EduRAG Local Llama: [0.82, 0.72] radius: 9, color: #38bdf8, stroke-color: #ffffff, stroke-width: 2px
 ```
 
 </details>
