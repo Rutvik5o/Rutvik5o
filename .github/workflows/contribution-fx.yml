@@ -1,0 +1,30 @@
+name: Cyberpunk Circuit Contribution FX
+
+on:
+  schedule:
+    - cron: "30 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-fx:
+    runs-on: ubuntu-latest
+    name: Generate Animated Circuit Contribution FX
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Sur1ive/contribution-fx@v1
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist-fx/contribution-fx-dark.svg?theme=circuit&mode=dark
+            dist-fx/contribution-fx-light.svg?theme=circuit&mode=light
+      - name: Publish FX SVGs to fx branch
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          branch: fx
+          folder: dist-fx
+          token: ${{ secrets.GITHUB_TOKEN }}
+          clean: true
+          force: true
