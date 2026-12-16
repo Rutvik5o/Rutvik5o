@@ -1,571 +1,520 @@
-<!-- ██████████████████████████████████████████████████████████████████████████ -->
-<!--   RUTVIK PRAJAPATI  ·  AI ENGINEER  ·  MAXIMUM-TIER GITHUB PROFILE 2025  -->
-<!--   Neural · Cyberpunk · Gradient · Data Science · Elite                    -->
-<!-- ██████████████████████████████████████████████████████████████████████████ -->
-
-<!--
-  ╔══════════════════════════════════════════════════════════════════════════╗
-  ║  SETUP CHECKLIST (one-time, 5 minutes):                                  ║
-  ║                                                                          ║
-  ║  1. Upload header.svg → root of Rutvik5o/Rutvik5o repo                   ║
-  ║                                                                          ║
-  ║  2. Create a GitHub PAT (Settings → Developer Settings →                 ║
-  ║     Personal Access Tokens → Fine-grained):                              ║
-  ║     Permissions: read:user, read:packages, repo (read)                   ║
-  ║     → Save as repo secret: METRICS_TOKEN                                 ║
-  ║                                                                          ║
-  ║  3. Upload generate-stats.yml →                                          ║
-  ║     .github/workflows/generate-stats.yml                                 ║
-  ║                                                                          ║
-  ║  4. Go to Actions tab → Run "Generate GitHub Stats Cards" manually once  ║
-  ║     This creates the `dist` and `output` branches automatically          ║
-  ║                                                                          ║
-  ║  5. Push this README.md → everything auto-updates every 8 hours ✅       ║
-  ╚══════════════════════════════════════════════════════════════════════════╝
--->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!--   RUTVIK PRAJAPATI · AI / ML ENGINEER · CYBERPUNK AI LAB PROFILE            -->
+<!--   Live SVG assets hosted in ./images/ on Rutvik5o/Rutvik5o (main branch)    -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<!-- ┌─────────────────────────────────────────────────────┐ -->
-<!--  │        CUSTOM ANIMATED SVG HERO HEADER              │ -->
-<!-- └─────────────────────────────────────────────────────┘ -->
+<!-- ── LIVE ANIMATED CYBERPUNK AI LAB HERO BANNER ── -->
+<a href="https://github.com/Rutvik5o">
+  <img src="./images/rutvik-hero.svg?v=4" width="100%" alt="Rutvik Prajapati — AI / ML Engineer · LLMs, Hybrid RAG, Vision & Agentic AI"/>
+</a>
 
-<img src="./header.svg" width="100%" alt="Rutvik Prajapati — AI Engineer · AIDTM"/>
+<!-- ── DYNAMIC NEON TYPING MARQUEE ── -->
+<a href="https://github.com/Rutvik5o">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2600&pause=900&color=00FFE7&center=true&vCenter=true&width=820&height=46&lines=%E2%9A%A1+Architecting+Production+LLM%2C+Hybrid+RAG+%26+Agentic+Systems;%F0%9F%A7%A0+Deep+Learning+%C2%B7+BERT+%C2%B7+TFT+%C2%B7+GAT+%C2%B7+YOLOv8n+ONNX+Edge;%F0%9F%9A%80+Shipping+End-to-End+AI+Products+%C2%B7+FastAPI+%C2%B7+Next.js+14+%C2%B7+Docker" alt="Typing Marquee" />
+</a>
+
+<!-- ── VIBRANT CYBERPUNK CONNECT & LIVE METRICS BAR ── -->
+<p>
+  <a href="https://linkedin.com/in/rutvik50"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=050811" alt="LinkedIn"/></a>
+  <a href="https://github.com/Rutvik5o"><img src="https://img.shields.io/badge/GitHub-0891b2?style=for-the-badge&logo=github&logoColor=00ffe7&labelColor=050811" alt="GitHub"/></a>
+  <a href="https://x.com/@OzaRutvik50"><img src="https://img.shields.io/badge/X-6d28d9?style=for-the-badge&logo=x&logoColor=white&labelColor=050811" alt="X"/></a>
+  <a href="https://quora.com/profile/Rutvik-Prajapati-64"><img src="https://img.shields.io/badge/Quora-ea580c?style=for-the-badge&logo=quora&logoColor=white&labelColor=050811" alt="Quora"/></a>
+  <a href="https://pinterest.com/rutvik50"><img src="https://img.shields.io/badge/Pinterest-be123c?style=for-the-badge&logo=pinterest&logoColor=white&labelColor=050811" alt="Pinterest"/></a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/github/followers/Rutvik5o?style=for-the-badge&label=FOLLOWERS&labelColor=050811&color=0891b2" alt="Followers"/>
+  <img src="https://img.shields.io/badge/INSTITUTE-AIDTM%2C%20Ahmedabad-6d28d9?style=for-the-badge&labelColor=050811" alt="AIDTM"/>
+  <img src="https://img.shields.io/badge/FOCUS-LLMs%20%C2%B7%20RAG%20%C2%B7%20Agents%20%C2%B7%20CV-0284c7?style=for-the-badge&labelColor=050811" alt="Focus"/>
+  <img src="https://img.shields.io/badge/STATUS-SHIPPING%20AI-ea580c?style=for-the-badge&labelColor=050811" alt="Status"/>
+</p>
 
 </div>
 
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+<p align="center">
+  <img src="./images/neon-divider.svg?v=3" width="100%" alt="divider"/>
+</p>
+
+### Core Optimization Objective
+
+$$\mathcal{L}_{\text{eng}}(\theta) \;=\; \mathbb{E}_{x \sim \mathcal{D}_{\text{prod}}} \Big[\; \underbrace{\text{Hallucination}\big(f_\theta(x)\big)}_{\text{Hybrid RAG + Citations}} \;+\; \lambda\,\underbrace{\text{Latency}\big(f_\theta(x)\big)}_{\text{ONNX Edge + FastAPI}} \;-\; \beta\,\underbrace{\text{Intelligence}\big(f_\theta(x)\big)}_{\text{LLMs + GNN + Agents}} \;\Big]$$
+
+- **Currently shipping:** [**Vellum-AI**](https://github.com/Rutvik5o/Vellum-AI) (citation-verified AI research studio with long-term memory), [**ChainGuard AI**](https://github.com/Rutvik5o/ChainGuard-AI-Intelligent-Supply-Chain-Disruption-Prediction-Platform) (geopolitical risk forecasting with BERT + TFT + GAT), and [**CrowdVision**](https://github.com/Rutvik5o/CrowdVision) (real-time YOLOv8n + ByteTrack edge analytics).
+- **Engineering focus:** Turning research architectures — LLMs, Hybrid RAG, LangGraph agents, temporal/graph deep learning, and edge computer vision — into full-stack production software.
+- **Open to:** AI / ML Engineer roles, applied research collaborations, and high-impact open-source systems · **AIDTM, Ahmedabad, India**.
+
+<p align="center">
+  <img src="./images/neon-divider.svg?v=3" width="100%" alt="divider"/>
+</p>
+
+## Flagship AI Systems
+
+<!-- Empty <tr></tr> rows cleanly disable GitHub's alternating table zebra-striping -->
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [<kbd>01</kbd> Vellum-AI](https://github.com/Rutvik5o/Vellum-AI) &nbsp; ![Research Studio](https://img.shields.io/badge/RESEARCH-STUDIO-0891b2?style=flat-square&labelColor=0b1224)
+AI research studio to chat with scientific papers, verify claims with live inline citations, and retain persistent long-term research memory across sessions.
+<br/><br/>
+![Research RAG](https://img.shields.io/badge/Research_RAG-0e7490?style=flat-square)
+![Citations](https://img.shields.io/badge/Live_Citations-1e3a5f?style=flat-square)
+![Memory](https://img.shields.io/badge/Long--Term_Memory-312e81?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-1e293b?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### [<kbd>02</kbd> ChainGuard AI](https://github.com/Rutvik5o/ChainGuard-AI-Intelligent-Supply-Chain-Disruption-Prediction-Platform) &nbsp; ![Stars](https://img.shields.io/badge/%E2%98%85_2-GAT_%2B_TFT-6d28d9?style=flat-square&labelColor=0b1224)
+Real-time global supply chain disruption predictor combining **BERT + LSTM + Temporal Fusion Transformer + Graph Attention Networks** with a live world risk map.
+<br/><br/>
+![BERT](https://img.shields.io/badge/BERT_%2B_LSTM-4c1d95?style=flat-square)
+![TFT](https://img.shields.io/badge/TFT_%2B_GAT-5b21b6?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-0f766e?style=flat-square)
+![React](https://img.shields.io/badge/React-1e293b?style=flat-square)
+
+</td>
+</tr>
+<tr></tr>
+<tr>
+<td width="50%" valign="top">
+
+### [<kbd>03</kbd> CrowdVision](https://github.com/Rutvik5o/CrowdVision) &nbsp; ![Edge Vision](https://img.shields.io/badge/%E2%98%85_1-ONNX_EDGE-ea580c?style=flat-square&labelColor=0b1224)
+Real-time people counting &amp; queue intelligence powered by **YOLOv8n + ByteTrack** — density heatmaps, wait-time prediction, smart alerts, CSV analytics, and **ONNX** edge deployment.
+<br/><br/>
+![YOLOv8n](https://img.shields.io/badge/YOLOv8n-c2410c?style=flat-square)
+![ByteTrack](https://img.shields.io/badge/ByteTrack-9a3412?style=flat-square)
+![ONNX](https://img.shields.io/badge/ONNX_Edge-1d4ed8?style=flat-square)
+![Next.js 14](https://img.shields.io/badge/Next.js_14-1e293b?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### [<kbd>04</kbd> Agentic QA Workforce](https://github.com/Rutvik5o/Agentic-Quality-Assurance-Response-System) &nbsp; ![Agents](https://img.shields.io/badge/VOICE-AGENTS-9333ea?style=flat-square&labelColor=0b1224)
+Autonomous voice-to-action AI system that transcribes customer calls with **Whisper**, routes critical escalations through **LangGraph** agents, and automates real-time email responses.
+<br/><br/>
+![Whisper](https://img.shields.io/badge/Whisper_ASR-6b21a8?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-4c1d95?style=flat-square)
+![Agents](https://img.shields.io/badge/Autonomous_Routing-312e81?style=flat-square)
+
+</td>
+</tr>
+<tr></tr>
+<tr>
+<td width="50%" valign="top">
+
+### [<kbd>05</kbd> EduRAG](https://github.com/Rutvik5o/EduRAG__AI-Teaching-Assistant-RAG-Powered) &nbsp; ![Local RAG](https://img.shields.io/badge/%E2%98%85_1-LLAMA_3.2-2563eb?style=flat-square&labelColor=0b1224)
+AI teaching assistant that transforms long lecture videos into an indexed, searchable Q&amp;A knowledge base powered by **local RAG** and **Llama 3.2**.
+<br/><br/>
+![Local RAG](https://img.shields.io/badge/Local_RAG-1d4ed8?style=flat-square)
+![Llama 3.2](https://img.shields.io/badge/Llama_3.2-1e40af?style=flat-square)
+![Vector DB](https://img.shields.io/badge/Vector_DB-0f766e?style=flat-square)
+![Python](https://img.shields.io/badge/Python-1e293b?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### [<kbd>06</kbd> Churn Analyzer + Sonar RAG](https://github.com/Rutvik5o/Customer_Churn_Analyzer-Dark-PowerBI_RAG) &nbsp; ![Sonar RAG](https://img.shields.io/badge/SONAR-RAG_BI-059669?style=flat-square&labelColor=0b1224)
+PowerBI-style dark analytics dashboard combining customer churn KPI modeling with **Perplexity Sonar RAG** for natural-language data interrogation (`Upload → Ask → Insights`).
+<br/><br/>
+![Perplexity Sonar](https://img.shields.io/badge/Perplexity_Sonar-047857?style=flat-square)
+![Churn ML](https://img.shields.io/badge/Churn_ML-065f46?style=flat-square)
+![Analytics](https://img.shields.io/badge/Dark_BI-1e293b?style=flat-square)
+
+</td>
+</tr>
+</table>
+
+<div align="right">
+  <kbd><a href="https://github.com/Rutvik5o?tab=repositories"><b>Browse all 52 repositories →</b></a></kbd>
+</div>
+
+<p align="center">
+  <img src="./images/neon-divider.svg?v=3" width="100%" alt="divider"/>
+</p>
+
+## 3D Neural Lab · Loss Landscape &amp; Isometric AI Stack
 
 <div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=23&duration=2500&pause=800&color=00FFE7&center=true&vCenter=true&width=800&height=65&lines=🧠+Architecting+Intelligent+Systems+from+Scratch;🤖+Fine-tuning+LLMs+%26+Transformer+Architectures;🔬+Deep+Learning+%7C+CV+%7C+NLP+%7C+Generative+AI;📡+RAG+Pipelines+·+Vector+DBs+·+AI+Agents;🚀+Shipping+AI+Products+at+Production+Scale;📊+Turning+Raw+Data+into+Real+Intelligence)](https://git.io/typing-svg)
-
-<br/>
-
-![](https://komarev.com/ghpvc/?username=rutvik5o&style=for-the-badge&color=000000&labelColor=00ffe7&label=👁+VISITORS)
-&nbsp;
-![](https://img.shields.io/github/followers/rutvik5o?style=for-the-badge&logo=github&logoColor=000000&labelColor=ffffff&color=000000&label=⭐+FOLLOWERS)
-&nbsp;
-![](https://img.shields.io/badge/🏫_AIDTM-Ahmedabad-ffffff?style=for-the-badge&labelColor=7000ff)
-&nbsp;
-![](https://img.shields.io/badge/📍_INDIA-Ahmedabad-ffffff?style=for-the-badge&labelColor=ff6e00)
-&nbsp;
-![](https://img.shields.io/badge/⚡_STATUS-BUILDING%20AI-000000?style=for-the-badge&labelColor=00ff88)
-
-<br/>
-<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="760"/>
-
+  <img src="./images/ai-3d-stack.svg?v=2" width="100%" alt="3D Gradient-Descent Loss Landscape and 4-Layer Isometric Glass AI Stack"/>
 </div>
 
----
+<br/>
 
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
-<!--                        ABOUT ME                                    -->
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+<div align="center">
+  <img src="./images/ai-neural-radar.svg?v=4" width="100%" alt="Cyberpunk 6-Axis AI Capability Radar and Production Lifecycle HUD"/>
+</div>
 
-<img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="350"/>
+<br/>
 
-### `⚡ $ whoami --verbose`
+<details>
+<summary><kbd>BLUEPRINT</kbd> &nbsp;<b>Expand Production AI Architecture Diagram &amp; LLM Trade-Off Matrix</b></summary>
 
-```
-╔══════════════════════════════════════════════════╗
-║  IDENTITY                                        ║
-║  ─────────────────────────────────────────────   ║
-║  name      →  Rutvik Prajapati                  ║
-║  role      →  AI Engineer · ML Architect        ║
-║  institute →  AIDTM, Ahmedabad 🎓               ║
-║  location  →  India 🇮🇳                           ║
-║  uptime    →  20+ years  🟢                      ║
-╠══════════════════════════════════════════════════╣
-║  ACTIVE MODULES                                  ║
-║  ─────────────────────────────────────────────   ║
-║   ◈  Generative AI · LLM Fine-tuning             ║
-║   ◈  Transformer Architectures · BERT · GPT      ║
-║   ◈  RAG Systems · Vector DBs · AI Agents        ║
-║   ◈  Computer Vision · YOLO · CNNs · CLIP        ║
-║   ◈  NLP · Sentiment · NER · Summarization       ║
-║   ◈  MLOps · Docker · FastAPI · AWS · GCP        ║
-╠══════════════════════════════════════════════════╣
-║  LOADING MODULES                                 ║
-║  ─────────────────────────────────────────────   ║
-║   ⚡ Agentic AI     [████████░░]  80%            ║
-║   ⚡ Diffusion Mdls [██████░░░░]  60%            ║
-║   ⚡ Multi-modal    [█████░░░░░]  55%            ║
-║   ⚡ Federated ML   [████░░░░░░]  45%            ║
-╚══════════════════════════════════════════════════╝
+<br/>
+
+```mermaid
+flowchart LR
+    classDef cyan fill:#07131c,stroke:#00ffe7,stroke-width:1.6px,color:#99f6e4
+    classDef violet fill:#140d29,stroke:#7c3aed,stroke-width:1.6px,color:#ddd6fe
+    classDef amber fill:#1f1106,stroke:#ff6e00,stroke-width:1.6px,color:#fed7aa
+
+    D1["Papers · CCTV · Audio"]:::cyan --> D2["Whisper / YOLOv8 / Chunking"]:::cyan
+    Q(["Live Query / Stream"]):::violet --> A{"LangGraph Agent<br/>& Model Router"}:::violet
+    D2 -.-> R["Hybrid Vector Search<br/>+ Citation Verification"]:::cyan
+    A <--> R
+    A <--> L["LLMs · BERT · TFT · GAT<br/>(Llama 3.2 / QLoRA)"]:::violet
+    A --> S["FastAPI · Next.js 14<br/>ONNX Edge · Docker"]:::cyan
+    S --> E["DeepEval / RAGAS<br/>& Live Telemetry"]:::amber
+    E -.->|"Feedback & Retrain"| L
+
+    linkStyle 0,1,3,4,5,6 stroke:#00ffe7,stroke-width:1.5px
+    linkStyle 2 stroke:#7c3aed,stroke-width:1.5px,stroke-dasharray: 4 4
+    linkStyle 7 stroke:#ff6e00,stroke-width:1.5px,stroke-dasharray: 5 5
 ```
 
-<br clear="right"/>
+<br/>
 
----
+```mermaid
+%%{init: {
+  "theme": "base",
+  "themeVariables": {
+    "darkMode": true,
+    "background": "#0d1117",
+    "primaryTextColor": "#e6edf3",
+    "lineColor": "#00ffe7",
+    "quadrant1Fill": "#071a22",
+    "quadrant2Fill": "#160e2b",
+    "quadrant3Fill": "#12151f",
+    "quadrant4Fill": "#1f1208",
+    "quadrant1TextFill": "#00ffe7",
+    "quadrant2TextFill": "#c4b5fd",
+    "quadrant3TextFill": "#94a3b8",
+    "quadrant4TextFill": "#ff6e00",
+    "quadrantPointTextFill": "#f8fafc"
+  }
+}}%%
+quadrantChart
+    title AI System Latency vs. Reasoning Trade-Offs
+    x-axis High Latency --> Low Latency
+    y-axis Fast Perception --> Deep Reasoning
+    quadrant-1 Production Agents (Sweet Spot)
+    quadrant-2 Deep Research & Forecasting
+    quadrant-3 Offline Batch Training
+    quadrant-4 Real-Time Edge Vision
+    Vellum-AI Research RAG: [0.68, 0.90] radius: 10, color: #00ffe7, stroke-color: #ffffff, stroke-width: 1.5px
+    ChainGuard TFT + GAT: [0.42, 0.88] radius: 10, color: #a78bfa, stroke-color: #ffffff, stroke-width: 1.5px
+    CrowdVision YOLOv8n ONNX: [0.94, 0.34] radius: 9, color: #ff6e00, stroke-color: #ffffff, stroke-width: 1.5px
+    EduRAG Local Llama 3.2: [0.82, 0.72] radius: 9, color: #38bdf8, stroke-color: #ffffff, stroke-width: 1.5px
+```
 
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
-<!--                   PYTHON ENGINEER CODE CARD                        -->
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+</details>
+
+<p align="center">
+  <img src="./images/neon-divider.svg?v=3" width="100%" alt="divider"/>
+</p>
+
+## `>_` Interactive AI Lab Console
+
+> [!TIP]
+> **Cyber-Lab Terminal Deck** — Click any command module below to inspect live compute specs, architecture laws, cross-domain attention synergy, or collaboration endpoints.
+
+<table>
+<tr>
+<td width="100%">
+
+<details open>
+<summary><img src="https://img.shields.io/badge/01-rutvik--smi-0891b2?style=for-the-badge&logo=nvidia&logoColor=00ffe7&labelColor=050811" align="absmiddle"/> &nbsp;&nbsp;<b>Active AI Systems &amp; Compute Cluster Telemetry</b></summary>
+
+<br/>
+
+```ini
+[RUTVIK-SMI // 2026.12 — AI / ML SYSTEMS CLUSTER]
+Engineer   = Rutvik Prajapati (@Rutvik5o)
+Institute  = AIDTM (Adani Institute of Digital Technology Management)
+Location   = Ahmedabad, Gujarat, India
+Specialty  = LLMs | Hybrid RAG | Agentic AI | Edge Vision (ONNX) | GNN / TFT
+Runtime    = FastAPI · Next.js 14 · Docker · Kubernetes · MLflow
+
+[ACTIVE PROCESSES — SHIPPED & LIVE REPOSITORIES]
+PID_101 = Vellum-AI            :: Research RAG    -> Live Citations + Long-Term Memory
+PID_102 = ChainGuard-AI        :: Forecasting     -> BERT + LSTM + TFT + GAT World Risk Map
+PID_103 = CrowdVision          :: Edge Vision     -> YOLOv8n + ByteTrack + ONNX Analytics
+PID_104 = Agentic-QA-Workforce :: Voice Agents    -> Whisper ASR + LangGraph Escalation
+PID_105 = EduRAG               :: Local RAG       -> Llama 3.2 + Lecture Video Q&A
+PID_106 = Churn-Analyzer-RAG   :: Analytics + AI  -> Perplexity Sonar + Dark PowerBI
+```
+
+</details>
+
+</td>
+</tr>
+<tr></tr>
+<tr>
+<td width="100%">
+
+<details>
+<summary><img src="https://img.shields.io/badge/02-model__card.py-6d28d9?style=for-the-badge&logo=python&logoColor=c4b5fd&labelColor=050811" align="absmiddle"/> &nbsp;&nbsp;<b>AI Engineer Model Card &amp; Core Design Laws</b></summary>
+
+<br/>
 
 ```python
-#!/usr/bin/env python3
-# ╔══════════════════════════════════════════════════════════════════════╗
-# ║  rutvik_prajapati.py  ·  AI Engineer  ·  AIDTM, Ahmedabad  🇮🇳        ║
-# ╚══════════════════════════════════════════════════════════════════════╝
 from __future__ import annotations
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from typing import ClassVar, Final
+
 
 @dataclass(frozen=True)
 class RutvikPrajapati:
-    """
-    ⚡ AI Engineer who architects intelligent systems that think,
-       reason, learn, and create — at production scale.
-    """
+    """AI / ML Engineer building full-stack intelligent systems that ship."""
 
-    # ── Identity ────────────────────────────────────────────────────────
-    name:      Final[str] = "Rutvik Prajapati"
-    role:      Final[str] = "AI Engineer · ML Architect · Data Scientist"
+    name: Final[str] = "Rutvik Prajapati"
+    handle: Final[str] = "Rutvik5o"
+    role: Final[str] = "AI / ML Engineer · LLMs, Agents, Vision & MLOps"
     institute: Final[str] = "AIDTM — Adani Institute of Digital Technology Management"
-    location:  Final[str] = "Ahmedabad, India 🇮🇳"
+    location: Final[str] = "Ahmedabad, Gujarat, India"
 
-    # ── Arsenal ─────────────────────────────────────────────────────────
-    STACK: ClassVar[dict[str, list[str]]] = {
-        "🧠 Deep Learning" : ["PyTorch", "TensorFlow", "Keras", "JAX", "ONNX"],
-        "🤖 Generative AI" : ["LangChain", "LlamaIndex", "HuggingFace 🤗", "OpenAI"],
-        "📊 Data Science"  : ["Pandas", "NumPy", "Polars", "PySpark", "Plotly"],
-        "👁  Vision"       : ["OpenCV", "YOLO", "Detectron2", "CLIP", "SAM"],
-        "🗣  NLP"          : ["BERT", "Transformers", "spaCy", "NLTK", "Gensim"],
-        "🚀 MLOps"         : ["FastAPI", "Docker", "Kubernetes", "Airflow", "MLflow"],
-        "☁  Cloud"         : ["AWS SageMaker", "GCP Vertex AI", "Pinecone", "Redis"],
-    }
-
-    # ── Live Missions ───────────────────────────────────────────────────
-    SHIPPING: ClassVar[list[str]] = [
-        "🔥 Fine-tuning LLaMA-3.1 8B with QLoRA on domain corpus",
-        "⚡ Multi-hop RAG: Pinecone + LangChain + Reranker + FastAPI",
-        "🌐 Vision AI platform: YOLO · Django · TF Serving · React",
-        "🧬 Autonomous AI Agents with memory, planning & tool-use",
-        "📊 Real-time ML Dashboard: Streamlit + WebSockets + Kafka",
-    ]
-
-    def philosophy(self) -> str:
-        return "Data is the new oil. AI is the refinery. 🛢️ → ⚡"
-
-    def mantra(self) -> str:
-        return "Code it. Train it. Deploy it. Improve it. Repeat. 🔄"
-
-    def __str__(self) -> str:
-        return (
-            f"<AIEngineer name={self.name!r} "
-            f"institute='AIDTM' status='Building intelligence 🚀'>"
-        )
-
-if __name__ == "__main__":
-    me = RutvikPrajapati()
-    print(me)
-    # → <AIEngineer name='Rutvik Prajapati' institute='AIDTM' status='Building intelligence 🚀'>
-    print(me.philosophy())
-    # → Data is the new oil. AI is the refinery. 🛢️ → ⚡
+    design_laws: ClassVar[tuple[str, ...]] = (
+        "01. Ground every generation: verifiable citations over hallucinated fluency.",
+        "02. Match model to latency budget: ONNX edge for vision, hybrid RAG for knowledge.",
+        "03. Combine architectures cleanly: BERT + TFT + GAT when tabular meets text & graph.",
+        "04. Ship end-to-end systems: FastAPI + Next.js + Docker, never stranded notebooks.",
+    )
 ```
 
----
-
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
-<!--                       TECH ARSENAL                                  -->
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
-
-<div align="center">
-
-## ⚡ Arsenal of Intelligence
-
-<table>
-<tr>
-<td valign="top" width="50%" align="center">
-
-**🔴 AI · Deep Learning · LLMs**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/🤗_HuggingFace-FFD21E?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/🦜_LangChain-1C3C3C?style=for-the-badge)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![ONNX](https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white)
-
-</td>
-<td valign="top" width="50%" align="center">
-
-**🟢 Data Science · Analytics · Viz**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD343)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4c72b0?style=for-the-badge)
+</details>
 
 </td>
 </tr>
+<tr></tr>
 <tr>
-<td valign="top" width="50%" align="center">
+<td width="100%">
 
-**🔵 MLOps · Cloud · Infra**
+<details>
+<summary><img src="https://img.shields.io/badge/03-attention--matrix-ea580c?style=for-the-badge&logo=pytorch&logoColor=ffb067&labelColor=050811" align="absmiddle"/> &nbsp;&nbsp;<b>Multi-Head Cross-Domain Engineering Synergy</b></summary>
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/K8s-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=FF9900)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+<br/>
+
+```diff
+# Multi-Head Engineering Attention :: A = Softmax( Q * K^T / sqrt(d_k) )
+
+  QUERY \ KEY       |  LLMs   |   RAG   | Agents  | Vision  | GNN/TFT |  MLOps  |
+  ------------------+---------+---------+---------+---------+---------+---------+
++ LLMs & Post-Train | ███████ | ██████░ | ██████░ | ███░░░░ | ████░░░ | █████░░ |
++ Hybrid RAG        | ██████░ | ███████ | ██████░ | ███░░░░ | ███░░░░ | █████░░ |
++ Agentic AI        | ███████ | ██████░ | ███████ | ████░░░ | ███░░░░ | █████░░ |
+! Edge Vision       | ███░░░░ | ██░░░░░ | ████░░░ | ███████ | ███░░░░ | ██████░ |
+! GNN & Forecasting | ████░░░ | ███░░░░ | ███░░░░ | ███░░░░ | ███████ | █████░░ |
++ Full-Stack MLOps  | █████░░ | █████░░ | █████░░ | ██████░ | █████░░ | ███████ |
+  ------------------+---------+---------+---------+---------+---------+---------+
+# Legend:  + Core Production Mastery    ! Specialized High-Impact Builds
+```
+
+</details>
 
 </td>
-<td valign="top" width="50%" align="center">
+</tr>
+<tr></tr>
+<tr>
+<td width="100%">
 
-**🟡 Languages · DB · Tools**
+<details>
+<summary><img src="https://img.shields.io/badge/04-collaboration.yaml-059669?style=for-the-badge&logo=github&logoColor=34d399&labelColor=050811" align="absmiddle"/> &nbsp;&nbsp;<b>Roles, Research Collaborations &amp; Contact Protocol</b></summary>
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<br/>
+
+```yaml
+status: 200 OK · OPEN TO HIGH-IMPACT OPPORTUNITIES
+engineer: Rutvik Prajapati (@Rutvik5o)
+open_to:
+  - AI / ML Engineer & LLM Systems Roles
+  - Applied AI Research, Benchmarks & Paper Co-authoring
+  - Open-Source AI Systems, Agents & Hackathons
+  - Technical Consulting on RAG, Computer Vision & MLOps
+location: Ahmedabad, Gujarat, India (Open to Remote / Global)
+connect:
+  linkedin: https://linkedin.com/in/rutvik50
+  github:   https://github.com/Rutvik5o
+  x:        https://x.com/@OzaRutvik50
+```
+
+</details>
 
 </td>
 </tr>
 </table>
 
-### ⚙️ Full Tool Stack
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,fastapi,docker,kubernetes,aws,gcp,django,mongodb,postgres,redis,git,linux,vscode,cpp,js,mysql&perline=10&theme=dark"/>
+<p align="center">
+  <img src="./images/neon-divider.svg?v=3" width="100%" alt="divider"/>
+</p>
 
-</div>
+## Production Stack · Architectural Matrix
 
----
-
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
-<!--   GITHUB STATS  —  All verified working, no broken plugins          -->
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
-
-<div align="center">
-
-## 📊 Mission Control — Stats Dashboard
-
-<!-- ── ROW 1: Stats + Langs via github-profile-summary-cards (no rate limit) ── -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rutvik5o&theme=github_dark" height="180"/>
-&nbsp;
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rutvik5o&theme=github_dark" height="180"/>
-
-<br/><br/>
-
-<!-- ── ROW 2: Streak card ── -->
-<img src="https://streak-stats.demolab.com?user=Rutvik5o&theme=github-dark-blue&hide_border=true&background=0d0d0d&ring=00ffe7&fire=ff6e00&currStreakLabel=00ffe7&sideLabels=7fffed&dates=7fffed&border_radius=10&date_format=j%20M%5B%20Y%5D" height="175"/>
-
-<br/><br/>
-
-<!-- ── ROW 3: Profile overview + heatmap (Actions-generated, always works) ── -->
-<img src="https://raw.githubusercontent.com/Rutvik5o/Rutvik5o/dist/metrics-overview.svg" width="97%"/>
-
-<br/>
-
-<!-- ── ROW 4: Language breakdown (Actions-generated, no indepth) ── -->
-<img src="https://raw.githubusercontent.com/Rutvik5o/Rutvik5o/dist/metrics-languages.svg" width="97%"/>
-
-<br/><br/>
-
-<!-- ── ROW 5: Summary cards — 3 across ── -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rutvik5o&theme=github_dark" width="97%"/>
-
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Rutvik5o&theme=github_dark" height="165"/>
-&nbsp;
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Rutvik5o&theme=github_dark&utcOffset=5.5" height="165"/>
-&nbsp;
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rutvik5o&theme=github_dark" height="165"/>
-
-</div>
-
----
-
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
-<!--   HALL OF ACHIEVEMENTS — trophies (no broken plugins)               -->
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
-
-<div align="center">
-
-## 🏆 Hall of Achievements
-
-<img src="https://github-profile-trophy.vercel.app/?username=rutvik5o&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1&column=4" width="97%"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=rutvik5o&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1&column=4&rank=B,C" width="97%"/>
-
-</div>
-
----
-
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
-<!--                    NEURAL SKILL MATRIX                              -->
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
-
-<div align="center">
-
-## 🧠 Neural Skill Matrix
-
-</div>
-
-```
-╔══════════════════════════════════════════════════════════════════════════╗
-║  RUTVIK PRAJAPATI  ·  AI ENGINEER  ·  NEURAL BENCHMARK RESULTS          ║
-╠══════════════════════════════════════════════════════════════════════════╣
-║  DOMAIN               PROFICIENCY BENCHMARK                    TIER      ║
-║  ─────────────────────────────────────────────────────────────────────   ║
-║  🧠 Deep Learning     ██████████████████████████░░  93%      EXPERT     ║
-║  📊 Data Science      █████████████████████████░░░  91%      EXPERT     ║
-║  🤖 Generative AI     ████████████████████████░░░░  88%      ADVANCED   ║
-║  🗣  NLP & Text AI    ███████████████████████░░░░░  84%      ADVANCED   ║
-║  👁  Computer Vision  ████████████████████░░░░░░░░  78%      SKILLED    ║
-║  🚀 MLOps & Deploy    ██████████████████░░░░░░░░░░  73%      SKILLED    ║
-║  ☁  Cloud & Infra     ████████████████░░░░░░░░░░░░  68%      GROWING    ║
-║  🤖 AI Agents         █████████████░░░░░░░░░░░░░░░  58%      LOADING    ║
-╠══════════════════════════════════════════════════════════════════════════╣
-║  AGGREGATE INTELLIGENCE SCORE  ──────────────────  82%    🥷 AI_NINJA   ║
-╚══════════════════════════════════════════════════════════════════════════╝
-```
-
----
-
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
-<!--               DATA SCIENCE WORKFLOW CARD                           -->
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
-
-<div align="center">
-
-## 📈 The Data Science Loop
-
-</div>
-
-```python
-# ── Rutvik's Full Data Science Engineering Pipeline ──────────────────────────
-import pandas as pd, numpy as np, torch
-from sklearn.pipeline import Pipeline
-from sklearn.model_selection import cross_val_score
-import optuna, mlflow, shap
-
-def build_intelligence(raw_data: pd.DataFrame) -> dict:
-    """
-    ╔═══════════════════════════════════════════════════════════════════════╗
-    ║  STEP 1 │ 🔍 EXPLORE     →  EDA · heatmaps · distributions · outliers║
-    ║  STEP 2 │ 🧹 CLEAN       →  impute · encode · normalize · dedupe     ║
-    ║  STEP 3 │ 🔧 ENGINEER    →  PCA · embeddings · domain features       ║
-    ║  STEP 4 │ 🧠 MODEL       →  XGBoost · PyTorch · Transformer · BERT   ║
-    ║  STEP 5 │ ⚡ OPTIMIZE    →  Optuna HPO · early stopping · scheduler  ║
-    ║  STEP 6 │ 📏 EVALUATE    →  AUC · F1 · RMSE · confusion matrix       ║
-    ║  STEP 7 │ 🔬 EXPLAIN     →  SHAP · LIME · attention weights          ║
-    ║  STEP 8 │ 🐳 CONTAINERIZE→  Docker · FastAPI · health checks         ║
-    ║  STEP 9 │ ☁  DEPLOY      →  AWS SageMaker / GCP Vertex AI            ║
-    ║  STEP 10│ 📡 MONITOR     →  drift detection · latency · A/B test     ║
-    ║  STEP 11│ 🔄 RETRAIN     →  scheduled retraining · data pipelines    ║
-    ╚═══════════════════════════════════════════════════════════════════════╝
-    """
-    with mlflow.start_run():
-        study = optuna.create_study(direction="maximize")
-        study.optimize(lambda trial: cross_val_score(...).mean(), n_trials=100)
-        mlflow.log_params(study.best_params)
-        mlflow.log_metric("best_score", study.best_value)
-
-    return {"status": "🚀 deployed", "accuracy": "state_of_the_art", "serving": "FastAPI + Docker"}
-
-# philosophy: "Without data you're just another person with an opinion." — W.E. Deming
-```
-
----
-
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
-<!--               AI ENGINEERING SYSTEM DIAGRAM                        -->
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
-
-<div align="center">
-
-## 🧬 AI Engineering Pipeline
-
-</div>
-
-```
-╔═══════════════════════════════════════════════════════════════════════════╗
-║              RUTVIK'S PRODUCTION AI ENGINEERING SYSTEM                    ║
-╠══════════════╦══════════════╦═══════════════╦═══════════════════════════╣
-║   DATA IN    ║  PROCESSING  ║    MODELING   ║       PRODUCTION          ║
-╠══════════════╬══════════════╬═══════════════╬═══════════════════════════╣
-║  📄 Text     ║  🔤 Tokenize ║  🤗 BERT /    ║  🌐 FastAPI  REST        ║
-║  🖼 Images   ║  🔍 Feature  ║    GPT  /     ║  🐳 Docker  Container    ║
-║  📊 Tables   ║     Extract  ║    LLaMA /    ║  ☸  Kubernetes  Scale    ║
-║  🎤 Audio    ║  📐 Embed    ║    Mistral    ║  ☁  AWS / GCP  Cloud     ║
-║  🌐 Web Data ║  🗄 Pinecone ║               ║  📊 MLflow  Monitor      ║
-╠══════════════╩══════════════╩═══════════════╩═══════════════════════════╣
-║                                                                           ║
-║   INPUT ──► [TRANSFORMER] ──► PREDICTION ──► API ──► USERS              ║
-║                │                                        │                ║
-║            Fine-tune                           Feedback Loop             ║
-║            (LoRA/QLoRA)                      (Retrain on Errors)         ║
-║                                                                           ║
-╠═══════════════════════════════════════════════════════════════════════════╣
-║  RAG PIPELINE:  Query → Embed → Pinecone Search → Rerank → LLM → Answer ║
-║  AGENT LOOP:    Observe → Think → Plan → Act (Tools) → Reflect → Repeat  ║
-╚═══════════════════════════════════════════════════════════════════════════╝
-```
-
----
-
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
-<!--                    CURRENT PROJECTS                                 -->
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
-
-<div align="center">
-
-## 🔥 Currently Shipping
-
+<!-- Zebra-stripe-free 2x2 Cyberpunk Stack Matrix -->
 <table>
 <tr>
-<th>⚡ Project</th>
-<th>🛠 Stack</th>
-<th>🧠 Domain</th>
-<th>📡 Status</th>
+<td width="50%" valign="top">
+
+![Layer 01](https://img.shields.io/badge/LAYER_01-LLMs_%C2%B7_RAG_%C2%B7_AGENTS-0891b2?style=for-the-badge&labelColor=050811)
+<br/><br/>
+![PyTorch](https://img.shields.io/badge/PyTorch-0b1224?style=flat-square&logo=pytorch&logoColor=ee4c2c)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-0b1224?style=flat-square&logo=huggingface&logoColor=ffd21e)
+![LangGraph](https://img.shields.io/badge/LangGraph-0b1224?style=flat-square&logo=langchain&logoColor=00ffe7)
+![Llama 3.2](https://img.shields.io/badge/Llama_3.2-0b1224?style=flat-square&logo=meta&logoColor=38bdf8)
+![QLoRA](https://img.shields.io/badge/QLoRA_%2F_PEFT-0b1224?style=flat-square&logoColor=00ffe7)
+![Pinecone](https://img.shields.io/badge/Pinecone_%2F_Qdrant-0b1224?style=flat-square&logoColor=a78bfa)
+<br/><br/>
+<sub><i>Powering Vellum-AI, EduRAG, Agentic QA &amp; Churn Sonar RAG</i></sub>
+
+</td>
+<td width="50%" valign="top">
+
+![Layer 02](https://img.shields.io/badge/LAYER_02-VISION_%C2%B7_GNN_%C2%B7_SPEECH-6d28d9?style=for-the-badge&labelColor=050811)
+<br/><br/>
+![YOLOv8](https://img.shields.io/badge/YOLOv8n-0b1224?style=flat-square&logo=yolo&logoColor=00ffe7)
+![OpenCV](https://img.shields.io/badge/OpenCV-0b1224?style=flat-square&logo=opencv&logoColor=a78bfa)
+![ONNX](https://img.shields.io/badge/ONNX_Edge-0b1224?style=flat-square&logo=onnx&logoColor=38bdf8)
+![Whisper](https://img.shields.io/badge/Whisper_ASR-0b1224?style=flat-square&logo=openai&logoColor=ffffff)
+![TFT + GAT](https://img.shields.io/badge/BERT_%C2%B7_TFT_%C2%B7_GAT-0b1224?style=flat-square&logoColor=c4b5fd)
+![ByteTrack](https://img.shields.io/badge/ByteTrack-0b1224?style=flat-square&logoColor=ff6e00)
+<br/><br/>
+<sub><i>Powering CrowdVision CCTV Analytics &amp; ChainGuard Global Risk</i></sub>
+
+</td>
 </tr>
+<tr></tr>
 <tr>
-<td>🤖 <b>LLM Fine-Tuner</b></td>
-<td>LLaMA-3.1 · QLoRA · PEFT · HuggingFace</td>
-<td>Generative AI</td>
-<td>🔥 Active</td>
-</tr>
-<tr>
-<td>📡 <b>Multi-hop RAG</b></td>
-<td>LangChain · Pinecone · Reranker · FastAPI</td>
-<td>NLP · Retrieval</td>
-<td>⚡ Progress</td>
-</tr>
-<tr>
-<td>👁 <b>Vision AI App</b></td>
-<td>YOLO · OpenCV · Django · TF Serving</td>
-<td>Computer Vision</td>
-<td>🟡 Beta</td>
-</tr>
-<tr>
-<td>🗣 <b>NLP Dashboard</b></td>
-<td>BERT · Streamlit · Kafka · Seaborn</td>
-<td>Data Science</td>
-<td>✅ Shipped</td>
-</tr>
-<tr>
-<td>🧬 <b>AI Agent System</b></td>
-<td>LangChain · Tools · Memory · Planning</td>
-<td>Agentic AI</td>
-<td>🌱 Research</td>
-</tr>
-<tr>
-<td>📊 <b>ML API Platform</b></td>
-<td>FastAPI · Docker · K8s · AWS · Postgres</td>
-<td>MLOps</td>
-<td>📋 Planning</td>
+<td width="50%" valign="top">
+
+![Layer 03](https://img.shields.io/badge/LAYER_03-DATA_%C2%B7_EVALS_%C2%B7_OPT-ea580c?style=for-the-badge&labelColor=050811)
+<br/><br/>
+![Python](https://img.shields.io/badge/Python-0b1224?style=flat-square&logo=python&logoColor=38bdf8)
+![Polars](https://img.shields.io/badge/Polars_%2F_Pandas-0b1224?style=flat-square&logo=polars&logoColor=fbbf24)
+![PySpark](https://img.shields.io/badge/PySpark-0b1224?style=flat-square&logo=apachespark&logoColor=ff6e00)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-0b1224?style=flat-square&logo=scikitlearn&logoColor=f7931e)
+![DeepEval](https://img.shields.io/badge/DeepEval_%2F_RAGAS-0b1224?style=flat-square&logoColor=00ffe7)
+![Optuna](https://img.shields.io/badge/Optuna_%2F_SHAP-0b1224?style=flat-square&logoColor=c4b5fd)
+<br/><br/>
+<sub><i>Eval-driven grounding, HPO sweeps &amp; model explainability</i></sub>
+
+</td>
+<td width="50%" valign="top">
+
+![Layer 04](https://img.shields.io/badge/LAYER_04-FULL--STACK_%C2%B7_MLOPS-059669?style=for-the-badge&labelColor=050811)
+<br/><br/>
+![FastAPI](https://img.shields.io/badge/FastAPI-0b1224?style=flat-square&logo=fastapi&logoColor=00ffe7)
+![Next.js 14](https://img.shields.io/badge/Next.js_14-0b1224?style=flat-square&logo=nextdotjs&logoColor=ffffff)
+![Docker](https://img.shields.io/badge/Docker-0b1224?style=flat-square&logo=docker&logoColor=38bdf8)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-0b1224?style=flat-square&logo=kubernetes&logoColor=60a5fa)
+![MLflow](https://img.shields.io/badge/MLflow-0b1224?style=flat-square&logo=mlflow&logoColor=38bdf8)
+![Kafka](https://img.shields.io/badge/Kafka_%2F_Redis-0b1224?style=flat-square&logo=apachekafka&logoColor=ff6e00)
+<br/><br/>
+<sub><i>Containerized inference APIs, streaming &amp; cloud deployment</i></sub>
+
+</td>
 </tr>
 </table>
 
+<br/>
+
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,fastapi,nextjs,ts,docker,kubernetes,postgres,redis,kafka,aws,gcp,linux&theme=dark&perline=8" alt="Core Stack Icons" />
+  </a>
 </div>
 
----
-
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
-<!--                 CONTRIBUTION ACTIVITY GRAPH                         -->
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+<p align="center">
+  <img src="./images/neon-divider.svg?v=3" width="100%" alt="divider"/>
+</p>
 
 <div align="center">
 
-## 🌊 Neural Activity Graph
+<!-- ── MISSION CONTROL CYBERPUNK HUD HEADER ── -->
+<img src="./images/mission-control-hud.svg?v=1" width="100%" alt="Mission Control — 3D Skyline & Telemetry"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rutvik5o&bg_color=0d0d0d&color=00ffe7&line=00ffe7&point=ff6e00&area=true&area_color=00ffe715&hide_border=true&radius=8&custom_title=Rutvik%27s%20Contribution%20Neural%20Graph" width="97%"/>
+<br/>
 
-</div>
-
----
-
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
-<!--        SNAKE — from your own repo's output branch                   -->
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
-
-<div align="center">
-
-## 🐍 Consuming Knowledge · Every Single Day
-
+<!-- ── REAL 3D EXTRUDED ISOMETRIC CONTRIBUTION SKYLINE (Cyberpunk Skinned via Action) ── -->
 <picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Rutvik5o/Rutvik5o/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Rutvik5o/Rutvik5o/output/github-contribution-grid-snake.svg">
-  <img alt="Snake animation"
-    src="https://raw.githubusercontent.com/Rutvik5o/Rutvik5o/output/github-contribution-grid-snake-dark.svg"
-    width="97%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg?v=2">
+  <img alt="3D Isometric GitHub Contribution Skyline" src="./profile-3d-contrib/profile-night-rainbow.svg?v=2" width="98%"/>
 </picture>
 
-</div>
-
----
-
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
-<!--                        CONNECT                                      -->
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
-
-<div align="center">
-
-## 🌐 Establish Neural Link
-
-<a href="https://linkedin.com/in/rutvik50">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=030012"/>
-</a>
-&nbsp;
-<a href="https://github.com/rutvik5o">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=030012"/>
-</a>
-&nbsp;
-<a href="https://x.com/@OzaRutvik50">
-  <img src="https://img.shields.io/badge/X_(Twitter)-Connect-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=030012"/>
-</a>
-&nbsp;
-<a href="https://quora.com/profile/Rutvik-Prajapati-64">
-  <img src="https://img.shields.io/badge/Quora-Answers-B92B27?style=for-the-badge&logo=quora&logoColor=white&labelColor=030012"/>
-</a>
-&nbsp;
-<a href="https://pinterest.com/rutvik50">
-  <img src="https://img.shields.io/badge/Pinterest-Explore-E60023?style=for-the-badge&logo=pinterest&logoColor=white&labelColor=030012"/>
-</a>
-
-<br/><br/>
-<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="700"/>
 <br/><br/>
 
-```
-╔═══════════════════════════════════════════════════════════════════╗
-║                          OPEN TO:                                 ║
-║                                                                   ║
-║   ◈  AI / ML Engineering Collaborations & Research               ║
-║   ◈  Open Source Contributions & Hackathons  🏆                  ║
-║   ◈  Freelance AI / Data Science Consulting  💼                  ║
-║   ◈  Research Paper Co-authoring  📄                             ║
-║   ◈  Full-time AI/ML Engineering Opportunities  🚀               ║
-║                                                                   ║
-║   📧  Reach out — let's build something intelligent together!     ║
-╚═══════════════════════════════════════════════════════════════════╝
-```
+<!-- ── ANIMATED CYBERPUNK CIRCUIT CONTRIBUTION FX (GitHub Action) ── -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rutvik5o/Rutvik5o/fx/contribution-fx-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rutvik5o/Rutvik5o/fx/contribution-fx-light.svg">
+  <img alt="Cyberpunk Circuit Contribution FX" src="https://raw.githubusercontent.com/Rutvik5o/Rutvik5o/fx/contribution-fx-dark.svg" width="96%"/>
+</picture>
+
+<br/><br/>
+
+<!-- ── ACTIONS-GENERATED OVERVIEW + FULL-YEAR ISOMETRIC CALENDAR (100% UPTIME) ── -->
+<img src="https://raw.githubusercontent.com/Rutvik5o/Rutvik5o/dist/metrics-overview.svg" width="96%" alt="GitHub Metrics Overview"/>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,25:030012,65:000d1a,100:010008&height=180&section=footer&text=Let's%20Build%20Intelligence%20Together%20🚀&fontSize=24&fontColor=00ffe7&animation=twinkling&fontAlignY=60&desc=◈%20AIDTM%20·%20Ahmedabad%20·%20India%20◈%20AI%20Engineer%20◈%20ML%20Architect%20◈&descAlignY=82&descSize=12&descColor=7fffed" width="100%"/>
+<!-- ── STREAK CARD (MATCHING CYBERPUNK PALETTE) ── -->
+<img src="https://streak-stats.demolab.com?user=Rutvik5o&theme=github-dark-blue&hide_border=true&background=0d1117&ring=00ffe7&fire=ff6e00&currStreakLabel=00ffe7&sideLabels=c4b5fd&dates=94a3b8&border_radius=12&date_format=j%20M%5B%20Y%5D" height="170" alt="GitHub Streak"/>
+
+<br/><br/>
+
+<details>
+<summary><kbd>DEEP TELEMETRY</kbd> &nbsp;<b>Expand Contribution Snake, Language DNA, Activity Wave &amp; Peak Coding Hours</b></summary>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rutvik5o/Rutvik5o/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rutvik5o/Rutvik5o/output/github-contribution-grid-snake.svg">
+  <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/Rutvik5o/Rutvik5o/output/github-contribution-grid-snake-dark.svg" width="95%"/>
+</picture>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/Rutvik5o/Rutvik5o/dist/metrics-languages.svg" width="95%" alt="Language Breakdown"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rutvik5o&bg_color=0d1117&color=00ffe7&line=00ffe7&point=ff6e00&area=true&area_color=00ffe7&hide_border=true&radius=10&custom_title=Neural%20Contribution%20Wave" width="95%" alt="Contribution Activity Wave"/>
+
+<br/><br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rutvik5o&theme=github_dark" width="95%" alt="Profile Summary"/>
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rutvik5o&theme=github_dark" height="175" alt="Repos Per Language"/>
+&nbsp;
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Rutvik5o&theme=github_dark&utcOffset=5.5" height="175" alt="Productive Time"/>
+
+</details>
 
 </div>
 
-<!-- ══════════════════════════════════════════════════════════════════════ -->
-<!--    Crafted with ⚡ intelligence · Rutvik Prajapati · AIDTM · 🇮🇳       -->
-<!-- ══════════════════════════════════════════════════════════════════════ -->
+<p align="center">
+  <img src="./images/neon-divider.svg?v=3" width="100%" alt="divider"/>
+</p>
+
+<div align="center">
+
+<!-- ── QUICK COLLABORATION & LIVE VISITORS STRIP ── -->
+<p>
+  <a href="https://linkedin.com/in/rutvik50"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=050811" alt="LinkedIn"/></a>
+  <a href="https://github.com/Rutvik5o?tab=repositories"><img src="https://img.shields.io/badge/Explore_Projects-0891b2?style=for-the-badge&logo=github&logoColor=00ffe7&labelColor=050811" alt="Projects"/></a>
+  <a href="https://x.com/@OzaRutvik50"><img src="https://img.shields.io/badge/Follow_on_X-6d28d9?style=for-the-badge&logo=x&logoColor=white&labelColor=050811" alt="X"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Rutvik5o&style=for-the-badge&label=PROFILE+VIEWS&color=ea580c&labelColor=050811" alt="Profile Views"/>
+</p>
+
+<br/>
+
+<!-- ── BESPOKE COLORFUL LIVE-ANIMATED CYBERPUNK FOOTER BANNER ── -->
+<a href="https://linkedin.com/in/rutvik50">
+  <img src="./images/rutvik-footer.svg?v=1" width="100%" alt="Let's Build Intelligent Systems — Rutvik Prajapati"/>
+</a>
+
+</div>
