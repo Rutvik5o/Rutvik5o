@@ -43,7 +43,7 @@ $$\mathcal{L}_{\text{eng}}(\theta) \;=\; \mathbb{E}_{x \sim \mathcal{D}_{\text{p
 
 - **Currently shipping:** [**Vellum-AI**](https://github.com/Rutvik5o/Vellum-AI) (citation-verified AI research studio with long-term memory), [**ChainGuard AI**](https://github.com/Rutvik5o/ChainGuard-AI-Intelligent-Supply-Chain-Disruption-Prediction-Platform) (geopolitical risk forecasting with BERT + TFT + GAT), and [**CrowdVision**](https://github.com/Rutvik5o/CrowdVision) (real-time YOLOv8n + ByteTrack edge analytics).
 - **Engineering focus:** Turning research architectures — LLMs, Hybrid RAG, LangGraph agents, temporal/graph deep learning, and edge computer vision — into full-stack production software.
-- **Open to:** AI / ML Engineer roles, applied research collaborations, and high-impact open-source systems · **AIDTM, Ahmedabad, India**.
+- **Open to:** Applied research collaborations, and high-impact open-source systems · **AIDTM, Ahmedabad, India**.
 
 <p align="center">
   <img src="./images/neon-divider.svg?v=3" width="100%" alt="divider"/>
